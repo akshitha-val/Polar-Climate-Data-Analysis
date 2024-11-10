@@ -1,4 +1,4 @@
-# 🧊 Polar Climate Data Analysis
+# Polar Climate Data Analysis
 
 A Data Analytics and Visualization project focused on analyzing polar climate and environmental data using Python, exploratory data analysis (EDA), and statistical techniques.
 
