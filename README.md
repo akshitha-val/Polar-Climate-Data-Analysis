@@ -6,7 +6,7 @@ This project explores climate-related patterns, environmental observations, and 
 
 ---
 
-# 📌 Project Overview
+# Project Overview
 
 Polar regions play a critical role in Earth's climate system and environmental balance.  
 This project aims to:
