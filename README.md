@@ -58,7 +58,7 @@ polar/
 
 ---
 
-# 📊 Analysis Performed
+# Analysis Performed
 
 - Polar climate trend analysis
 - Temperature and environmental pattern analysis
