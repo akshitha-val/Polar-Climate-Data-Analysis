@@ -69,7 +69,7 @@ polar/
 
 ---
 
-# 📈 Visualizations Included
+# Visualizations Included
 
 - Line Charts
 - Scatter Plots
