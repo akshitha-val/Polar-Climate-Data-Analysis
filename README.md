@@ -80,7 +80,7 @@ polar/
 
 ---
 
-# 🧠 Model & Results
+# Model & Results
 
 The project includes analytical/model results stored inside:
 
