@@ -97,7 +97,7 @@ The results may include:
 
 ---
 
-# ⚙️ Installation
+# Installation
 
 ## 📥 Clone the Repository
 
