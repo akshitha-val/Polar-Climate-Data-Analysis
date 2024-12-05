@@ -99,7 +99,7 @@ The results may include:
 
 # Installation
 
-## 📥 Clone the Repository
+## Clone the Repository
 
 ```bash
 git clone <repository-url>
