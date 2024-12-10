@@ -115,7 +115,7 @@ cd polar
 
 ---
 
-## 📦 Install Dependencies
+## Install Dependencies
 
 ```bash
 pip install -r requirements.txt
