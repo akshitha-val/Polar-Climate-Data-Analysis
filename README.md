@@ -131,7 +131,7 @@ jupyter notebook
 
 ---
 
-# ▶️ Usage
+# Usage
 
 1. Open the notebook:
    - `Polar.ipynb`
