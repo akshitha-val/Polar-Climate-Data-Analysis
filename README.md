@@ -163,7 +163,7 @@ git add .
 
 ---
 
-## 💾 Commit Changes
+## Commit Changes
 
 ```bash
 git commit -m "Added Polar Climate Data Analysis project"
