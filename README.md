@@ -171,7 +171,7 @@ git commit -m "Added Polar Climate Data Analysis project"
 
 ---
 
-## 🚀 Push to GitHub
+## Push to GitHub
 
 ```bash
 git push origin main
