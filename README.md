@@ -179,7 +179,7 @@ git push origin main
 
 ---
 
-# 🔮 Future Improvements
+# Future Improvements
 
 - Real-time climate data integration
 - Interactive dashboards
