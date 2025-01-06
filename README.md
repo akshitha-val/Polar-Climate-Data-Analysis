@@ -196,6 +196,6 @@ Data Analyst | Full Stack Developer | Machine Learning Enthusiast
 
 ---
 
-# 📄 License
+# License
 
 This project is licensed under the MIT License.
