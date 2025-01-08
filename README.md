@@ -189,7 +189,7 @@ git push origin main
 
 ---
 
-# 👨‍💻 Author
+# Author
 
 **Nikhil Bhatt**  
 Data Analyst | Full Stack Developer | Machine Learning Enthusiast
