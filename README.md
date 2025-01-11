@@ -191,8 +191,8 @@ git push origin main
 
 # Author
 
-**Nikhil Bhatt**  
-Data Analyst | Full Stack Developer | Machine Learning Enthusiast
+**Akshitha Vallabhaneni**  
+Data Analyst
 
 ---
 
